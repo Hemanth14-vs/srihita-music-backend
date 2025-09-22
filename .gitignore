@@ -1,12 +1,5 @@
-target/
-*.class
+/target/
 *.log
-.project
-.classpath
-.settings/
-.idea/
-.DS_Store
 uploads/
-logs/
-application.properties
-application.yml
+.env
+.DS_Store
